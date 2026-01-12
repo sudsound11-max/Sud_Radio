@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Contatti – Movimento Giovanile Italia agli Italiani</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="main-header">
+    <div class="logo-area">
+      <div class="logo-circle">M.G.I.I.</div>
+      <div class="logo-text">
+        <span class="small">Movimento Giovanile</span>
+        <span class="big">Italia agli Italiani</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="chi-siamo.html">Chi siamo</a>
+      <a href="eventi.html">Eventi</a>
+      <a href="iscrizione.html">Iscriviti</a>
+      <a href="galleria.html">Galleria</a>
+      <a href="giornalino.html">Giornalino</a>
+      <a href="negozio.html">Negozio</a>
+      <a href="contatti.html" class="active">Contatti</a>
+    </nav>
+  </header>
+
+  <!-- TITOLO PAGINA -->
+  <section class="page-title">
+    <h1>Contatti</h1>
+    <div class="title-underline"></div>
+  </section>
+
+  <!-- FORM CONTATTI -->
+  <section class="section">
+    <div class="section-inner">
+
+      <p>
+        Hai domande, proposte o vuoi metterti in contatto con noi?  
+        Compila il modulo qui sotto e ti risponderemo il prima possibile.
+      </p>
+
+      <form class="form" id="contatti-form">
+
+        <div class="form-row">
+          <label>Nome</label>
+          <input type="text" id="contatto-nome" required>
+        </div>
+
+        <div class="form-row">
+          <label>Email</label>
+          <input type="email" id="contatto-email" required>
+        </div>
+
+        <div class="form-row">
+          <label>Messaggio</label>
+          <textarea id="contatto-messaggio" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn primary">Invia</button>
+        <p class="form-message" id="contatti-message"></p>
+
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>Movimento Giovanile Italia agli Italiani · Viva l'Italia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

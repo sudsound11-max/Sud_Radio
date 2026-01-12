@@ -1,0 +1,397 @@
+/* ===========================
+   STILE GENERALE
+   =========================== */
+
+:root {
+  --green: #008C45;
+  --white: #FFFFFF;
+  --red: #CD212A;
+  --gold: #D4AF37;
+  --dark-blue: #07101E;
+  --text-main: #f5f5f5;
+  --text-dark: #222;
+  --card-bg: #101822;
+  --alt-bg: #0b1420;
+  --border-soft: rgba(255, 255, 255, 0.08);
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.35s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, #10213a 0%, #050810 40%, #020308 100%);
+  color: var(--text-main);
+}
+
+/* ===========================
+   HEADER
+   =========================== */
+
+.main-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(2, 4, 10, 0.92);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 1.5rem;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.logo-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  background: radial-gradient(circle, #071526 0%, #020712 60%, #000000 100%);
+  color: var(--gold);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo-text .small {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  opacity: 0.7;
+}
+
+.logo-text .big {
+  font-size: 0.9rem;
+  font-family: 'Cinzel', serif;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* ===========================
+   NAVIGAZIONE
+   =========================== */
+
+.main-nav {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: background var(--transition-normal), border-color var(--transition-normal), transform var(--transition-fast);
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background: linear-gradient(90deg, rgba(0,140,69,0.18), rgba(205,33,42,0.18));
+  border-color: var(--gold);
+  transform: translateY(-1px);
+}
+
+/* ===========================
+   TITOLI PAGINA
+   =========================== */
+
+.page-title {
+  text-align: center;
+  padding: 3rem 1rem 1rem;
+}
+
+.page-title h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin: 0;
+}
+
+.title-underline {
+  width: 120px;
+  height: 3px;
+  background: var(--gold);
+  margin: 0.8rem auto 0;
+  border-radius: 999px;
+}
+
+/* ===========================
+   SEZIONI
+   =========================== */
+
+.section {
+  padding: 3.5rem 1.5rem;
+}
+
+.alt-section {
+  background: radial-gradient(circle at top, #0d1827 0%, #050912 60%, #020308 100%);
+}
+
+.section-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin-bottom: 1.2rem;
+  color: var(--white);
+}
+
+.section p {
+  max-width: 800px;
+  line-height: 1.7;
+  color: rgba(240, 240, 240, 0.9);
+}
+
+/* ===========================
+   HERO
+   =========================== */
+
+.hero-section {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 2rem;
+  align-items: center;
+  min-height: 65vh;
+}
+
+.hero-content h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 1rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.hero-banner {
+  position: relative;
+  border-radius: 1.4rem;
+  overflow: hidden;
+  border: 1px solid var(--border-soft);
+  background: radial-gradient(circle at top, #09182a 0%, #02030a 60%, #000000 100%);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.7);
+  padding: 1.2rem;
+}
+
+.flag-bar {
+  height: 20%;
+  border-radius: 0.8rem;
+  margin-bottom: 0.4rem;
+}
+
+.flag-green { background: linear-gradient(135deg, #008C45, #004f26); }
+.flag-white { background: linear-gradient(135deg, #f5f5f5, #d6d6d6); }
+.flag-red { background: linear-gradient(135deg, #CD212A, #8a0007); }
+
+/* ===========================
+   CARDS
+   =========================== */
+
+.cards-grid {
+  margin-top: 1.4rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.1rem;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 1rem;
+  border: 1px solid var(--border-soft);
+  padding: 1rem;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.85);
+  border-color: rgba(212,175,55,0.5);
+}
+
+.card h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 0;
+}
+
+.card .meta {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+/* ===========================
+   BOTTONI
+   =========================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  background: #333;
+  color: #f5f5f5;
+  transition: background var(--transition-normal), transform var(--transition-fast), box-shadow var(--transition-fast);
+  text-decoration: none;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, var(--green), var(--red));
+  box-shadow: 0 8px 18px rgba(0,0,0,0.7);
+}
+
+.btn.secondary {
+  background: radial-gradient(circle, #1f2742 0%, #050814 90%);
+  border: 1px solid rgba(212,175,55,0.8);
+}
+
+.btn.tertiary {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+.btn.small {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.75rem;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.8);
+}
+
+/* ===========================
+   FORM
+   =========================== */
+
+.form {
+  margin-top: 1.2rem;
+  max-width: 600px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.8rem;
+}
+
+.form-row label {
+  font-size: 0.8rem;
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
+}
+
+.form-row input,
+.form-row textarea {
+  background: #050814;
+  border: 1px solid var(--border-soft);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.7rem;
+  color: var(--text-main);
+  font-size: 0.9rem;
+}
+
+.form-row input:focus,
+.form-row textarea:focus {
+  outline: none;
+  border-color: rgba(212,175,55,0.7);
+  box-shadow: 0 0 0 1px rgba(212,175,55,0.4);
+}
+
+/* ===========================
+   GALLERIA
+   =========================== */
+
+.gallery-grid {
+  margin-top: 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.8rem;
+}
+
+.gallery-item {
+  border-radius: 0.9rem;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.gallery-item.placeholder {
+  border: 1px dashed rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.75);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* ===========================
+   FOOTER
+   =========================== */
+
+.site-footer {
+  padding: 1.2rem 1.5rem;
+  font-size: 0.8rem;
+  text-align: center;
+  border-top: 1px solid var(--border-soft);
+  background: #020308;
+  color: rgba(255,255,255,0.65);
+}
